@@ -49,3 +49,4 @@ next-env.d.ts
 # lo volvia a ignorar: el ejemplo es justamente lo unico que SI va al repo.
 .env*
 !.env.example
+CobrAI_Requerimientos_Telecobrador_Jefe.pdf
